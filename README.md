@@ -2,7 +2,7 @@
 
 **Econometría I — Facultad de Ciencias, UNAM · Semestre 2027-I**
 
-**Equipo:** [tu nombre] (trabajo individual)
+**Equipo:** Rebeca Macbeth Tilihuit Ortigoza (trabajo individual)
 
 ---
 
@@ -93,9 +93,7 @@ adjunta**.
 
 | Integrante | Qué hizo |
 |---|---|
-| [nombre 1] | [p. ej., limpieza de datos, estimación principal, verificación] |
-| [nombre 2] | |
-| [nombre 3] | |
+| Rebeca Macbeth Tilihuit Ortigoza | [limpieza de datos, estimación principal, verificación] |
 
 ## Referencias
 
