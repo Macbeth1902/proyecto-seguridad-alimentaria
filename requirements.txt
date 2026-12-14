@@ -1,0 +1,10 @@
+# Ambiente del proyecto. Fijar versiones EXACTAS (==).
+# BORRADOR: el viernes 18 se regenera con las versiones reales del
+# entorno .venv:  pip freeze > requirements.txt
+# (y se dejan sólo los paquetes que se usan).
+
+numpy==1.26.4
+pandas==2.2.3
+scipy
+statsmodels==0.14.6
+matplotlib==3.9.4
