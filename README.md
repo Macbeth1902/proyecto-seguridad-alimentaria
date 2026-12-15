@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | Fuente | INEGI, Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2024, [microdatos](https://www.inegi.org.mx/rnm/index.php/catalog/1116) |
-| Archivo | `datos/[archivo]` |
+| Archivo | `datos/crudos/hogares.csv`, `concentradohogar.csv` y `poblacion.csv` (no versionados; los baja `codigo/descargar_datos.py`). Cifras publicadas de referencia en `datos/referencia_inegi/` |
 | Unidad de observación | hogar |
 | N | [número] |
 | Periodo | 2024 (corte transversal) |
@@ -30,8 +30,12 @@
 |---|---|---|
 | | | |
 
-Si los datos no se pueden versionar por tamaño o licencia, `codigo/descargar_datos.py`
-debe obtenerlos y el README debe decir cómo.
+Los microdatos no se versionan por tamaño (`poblacion.csv` pesa unos 90 MB). Para
+obtenerlos, desde la raíz del repositorio:
+
+```bash
+python codigo/descargar_datos.py
+```
 
 ## Modelo y estimador
 
@@ -68,6 +72,7 @@ debe obtenerlos y el README debe decir cómo.
 git clone [url]
 cd [carpeta]
 pip install -r requirements.txt
+python codigo/descargar_datos.py
 ```
 
 Después, ejecutar en este orden:
