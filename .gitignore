@@ -72,3 +72,7 @@ credentials*.json
 # Pesan demasiado para GitHub (límite de 100 MB por archivo) y el
 # INEGI los distribuye libremente: codigo/descargar_datos.py los baja.
 datos/crudos/
+
+# --- Proyecto: base procesada ----------------------------------
+# La regenera codigo/01_datos.ipynb a partir de datos/crudos/.
+datos/procesados/
