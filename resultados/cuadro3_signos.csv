@@ -1,0 +1,13 @@
+,esperado,obtenido (logit),IC95 excluye 0,coincide
+Hay menores de 18,+,-,False,NO
+Jefatura femenina,+,+,True,sí
+"Chiapas, Guerrero u Oaxaca",+,+,False,sí
+ln(ingreso per cápita),-,-,True,sí
+Tamaño del hogar,ambiguo,-,True,—
+Edad de quien encabeza,sin anotar,-,True,—
+Localidad rural,ambiguo,-,True,—
+Hay adultos de 65+,ambiguo,-,True,—
+Escolaridad: primaria completa,-,-,True,sí
+Escolaridad: secundaria,-,-,True,sí
+Escolaridad: media superior,-,-,True,sí
+Escolaridad: superior,-,-,True,sí
