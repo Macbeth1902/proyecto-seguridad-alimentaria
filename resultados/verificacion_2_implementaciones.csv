@@ -1,0 +1,6 @@
+verificación,máxima diferencia,tolerancia,cumple
+2a · parámetros: propio vs statsmodels,7.185404798937256e-09,1e-06,True
+2a · log-verosimilitud: propio vs statsmodels,0.0,1e-06,True
+2a · EE (relativa): propio vs statsmodels,1.934509212512766e-06,0.001,True
+2b · AME (pp): fórmula vs diferencias finitas,1.9708750187419355e-09,1e-06,True
+2a · BFGS de 03 vs máximo (fracción del EE),0.01683694149555091,0.05,True

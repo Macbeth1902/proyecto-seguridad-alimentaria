@@ -1,0 +1,6 @@
+identidad,valor,tolerancia,cumple
+Σ_j P(y = j | x) = 1 (máx. |suma − 1| entre hogares),0.0,1e-10,True
+"Probabilidades fuera de (0, 1) (conteo)",0.0,0.0,True
+"Σ_j AME_j = 0 (máx. |suma| entre variables, pp)",3.0375701953744283e-13,1e-08,True
+Logit binario: |media(p̂) − media(y)|,5.551115123125783e-17,1e-06,True
+Gradiente analítico vs numérico (máx. dif. relativa),1.9466000409510884e-08,1e-06,True
