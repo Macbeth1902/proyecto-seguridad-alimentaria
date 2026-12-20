@@ -155,8 +155,13 @@ la situación del hogar. Se discute en la sección de identificación.
    `ic_ali_nc` contra `10_pm_ip_2024.xlsx`. Se reporta cada diferencia en puntos
    porcentuales.
 2. **Dos implementaciones:** log-verosimilitud del logit ordenado programada a mano y
-   maximizada con `scipy.optimize`, contra `OrderedModel`. Tolerancia: 1e-4 en
-   coeficientes y umbrales.
+   maximizada con `scipy.optimize` (BFGS más iteraciones de Newton), contra
+   `OrderedModel` llevado al máximo con Newton. Tolerancias: 1e-6 en coeficientes y
+   umbrales, 1e-3 relativa en errores estándar. *Actualizado el 18 de diciembre: la
+   tolerancia original era 1e-4; al implementarla se vio que el BFGS de `statsmodels`
+   con su tolerancia por omisión se detiene antes del máximo (a 1.7 % de un error
+   estándar), así que la comparación se hace contra el máximo exacto y esa distancia se
+   reporta aparte.*
 3. **Identidades:** las probabilidades predichas de cada hogar suman 1 y están en
    (0, 1); los AME de cada variable suman 0 entre las cuatro categorías.
 
