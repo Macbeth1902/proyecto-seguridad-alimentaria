@@ -37,7 +37,7 @@ un error que efectivamente ocurre y que las actividades de esta carpeta reproduc
   → *8 paquetes con `==`, tomados de `pip freeze` del entorno de trabajo.*
 - [x] La versión de Python está anotada.
 
-  → *Python 3.11.9. **Pendiente:** anotarla en el README (sábado).*
+  → *Python 3.11.9, anotado en el README, sección «Cómo reproducir».*
 - [x] Si hay aleatoriedad, la **semilla está fija y declarada en el texto**, no sólo en
       el código. Usar `np.random.default_rng(semilla)`, no `np.random.seed()`
       (ver `Semilla_Y_Reproducibilidad.ipynb`).

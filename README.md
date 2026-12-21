@@ -63,7 +63,7 @@ donde **x** incluye tamaño del hogar, edad y escolaridad de quien encabeza, loc
 - **Errores estándar agrupados por UPM.** La UPM es la unidad primaria de muestreo de la ENIGH: los hogares de una misma UPM se seleccionaron juntos y comparten choques no observados (mercado local, clima, servicios).
 - **Efectos marginales promedio (AME).** Se reporta el AME, no el efecto en la media (MEM): las variables de interés son binarias y el «hogar promedio», con valores fraccionarios de esas dummies, no existe. Para las dummies, el AME es el cambio discreto de 0 a 1. Se reportan en puntos porcentuales (pp). Los errores de los AME del logit ordenado se obtienen por el método delta.
 - **Pruebas.** Razón de verosimilitudes y Wald agrupado para la región (LR = 72.9; Wald = 36.4; p < 0.001) y la escolaridad (LR = 1,010.9 con 4 g. l.; p < 0.001), y una revisión informal del supuesto de líneas paralelas con logits binarios en cada corte (`resultados/cuadro6_razon_verosimilitudes.csv`, `cuadro7_lineas_paralelas.csv`).
-- **Sin ponderar.** Los modelos no usan el factor de expansión; los porcentajes descriptivos sí.
+- **Sin ponderar.** Los modelos no usan el factor de expansión: el objetivo es describir diferencias condicionales entre hogares, y los controles incluyen las variables con que se relaciona el diseño muestral (región, tipo de localidad). Los porcentajes descriptivos, que sí buscan representar a la población, se ponderan.
 
 ## Estrategia de identificación
 
@@ -83,7 +83,7 @@ Una lectura causal requeriría que, condicionando en los controles, la jefatura 
 
 En 2024, el 11.7 % de los hogares tenía inseguridad alimentaria moderada o severa (`cuadro1_distribucion_ins_ali.csv`). Las tres afirmaciones principales:
 
-1. **A igual ingreso, escolaridad, composición y tipo de localidad, los hogares encabezados por una mujer tienen una probabilidad 3.3 pp mayor de inseguridad alimentaria moderada o severa** (IC 95 %: 2.8 a 3.8). La brecha sin controles es de 3.0 pp (13.7 % contra 10.7 %), así que no se explica por los controles incluidos. Es el resultado más robusto: su AME está entre 2.9 y 3.3 pp en los cuatro modelos, y su pendiente es parecida en los tres cortes del modelo ordenado (`cuadro2b_brechas_vs_ame.csv`, `cuadro8_ame_robustez.csv`,
+1. **A igual ingreso, escolaridad, composición y tipo de localidad, los hogares encabezados por una mujer tienen una probabilidad 3.3 pp mayor de inseguridad alimentaria moderada o severa** (IC 95 %: 2.8 a 3.8). La brecha sin controles es de 3.0 pp (13.7 % contra 10.7 %), así que no se explica por los controles incluidos. Es el resultado más robusto: su AME está entre 2.9 y 3.3 pp en los cuatro modelos, y su pendiente tiene el mismo signo en los tres cortes del modelo ordenado, algo mayor en el de severa (`cuadro2b_brechas_vs_ame.csv`, `cuadro8_ame_robustez.csv`,
    `cuadro7_lineas_paralelas.csv`).
 
 2. **Las brechas sin controles de los hogares con menores de 18 (4.1 pp) y de los de Chiapas, Guerrero y Oaxaca (7.6 pp) dejan de distinguirse de cero al comparar hogares con el mismo ingreso y escolaridad.** En el logit binario, sus AME son de −0.4 pp (IC 95 %: −1.0 a 0.2) y 0.4 pp (IC 95 %: −0.6 a 1.4). Esas diferencias se asocian con desventajas de ingreso y escolaridad, no con la composición del hogar ni con la región en sí (`cuadro2b_brechas_vs_ame.csv`).

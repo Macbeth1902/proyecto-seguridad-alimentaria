@@ -140,7 +140,7 @@ la situación del hogar. Se discute en la sección de identificación.
 3. **AME** (no MEM) de cada variable de interés sobre P(`ins_ali` ≥ 2) y sobre cada
    categoría, en puntos porcentuales, con intervalo al 95 %. Se calculan a mano, como
    en `Clase_07` (`OrderedResults` no tiene `get_margeff()`); los intervalos, por
-   método delta o bootstrap [decidir el jueves].
+   método delta (decidido en `03_modelos`).
 4. Prueba de razón de verosimilitudes para la significancia conjunta de la región.
 5. AME del logit y del probit binarios junto a los del ordenado.
 6. Revisión informal de líneas paralelas: coeficientes de logits binarios a distintos
