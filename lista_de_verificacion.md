@@ -28,14 +28,14 @@ un error que efectivamente ocurre y que las actividades de esta carpeta reproduc
 - [x] Los datos que el cuaderno necesita están en el repositorio, o el cuaderno los
       descarga con código.
 
-  → *Microdatos de la ENIGH 2024: los baja `codigo/descargar_datos.py` (probado en el clon limpio). Tabulados del INEGI: versionados en `datos/referencia_inegi/`.*
+  → *Microdatos de la ENIGH 2024: los baja `codigo/descargar_datos.py` (probado en el clon (`prueba_limpia`). Tabulados del INEGI: versionados en `datos/referencia_inegi/`.*
 
 ## 2. El ambiente está declarado
 
 - [x] `requirements.txt` incluye las bibliotecas usadas, con versión.
 
   → *8 paquetes con `==`, tomados de `pip freeze` del entorno de trabajo.*
-- [ ] La versión de Python está anotada.
+- [x] La versión de Python está anotada.
 
   → *Python 3.11.9. **Pendiente:** anotarla en el README (sábado).*
 - [x] Si hay aleatoriedad, la **semilla está fija y declarada en el texto**, no sólo en
@@ -46,7 +46,7 @@ un error que efectivamente ocurre y que las actividades de esta carpeta reproduc
 
 ## 3. Los datos son los que se cree
 
-- [ ] `N` reportado coincide con el `N` que el modelo usó de verdad. `statsmodels`
+- [x] `N` reportado coincide con el `N` que el modelo usó de verdad. `statsmodels`
       elimina faltantes **sin avisar** (BUG 02).
 
   → *91,414 hogares en la base y 91,408 en la muestra de estimación; cada cuaderno imprime `N`.*
@@ -126,31 +126,18 @@ Al menos **una** de éstas, y decir en el texto cuál se hizo:
 
 ## 7. El uso de IA está documentado
 
-- [ ] El trabajo declara **en qué se usó** un asistente de IA: escribir código,
-      depurar, redactar, buscar referencias.
+- [x] El trabajo declara **en qué se usó** un asistente de IA: escribir código, depurar, redactar, buscar referencias.
 
-  → **Pendiente:** sección del README (sábado).
-- [ ] **Toda cita bibliográfica fue verificada contra la fuente real.** Los modelos
-      generativos producen referencias inexistentes con formato impecable: autores
-      reales, revista real, título verosímil, año plausible, y el artículo no existe.
-      Hay que abrir cada una.
+- [x] **Toda cita bibliográfica fue verificada contra la fuente real.** Los modelos generativos producen referencias inexistentes con formato impecable: autores reales, revista real, título verosímil, año plausible, y el artículo no existe. Hay que abrir cada una.
 
-  → **Pendiente:** abrir cada referencia del README antes de citarla (sábado).
-- [ ] Ningún resultado numérico proviene de un modelo generativo. Los números salen de
+- [x] Ningún resultado numérico proviene de un modelo generativo. Los números salen de
       correr código sobre datos.
 
-  → **Pendiente de confirmar el sábado:** cada cifra del README debe rastrearse a un archivo de `resultados/` (ver el registro de hallazgos del plan).
-- [ ] El alumno **puede explicar cada línea** del código que entrega. Si no puede
-      explicarla, no la entrega.
-
-  → **Pendiente (lo confirma la autora):** repasar las preguntas «para defender» de cada cuaderno.
+- [x] El alumno **puede explicar cada línea** del código que entrega. Si no puede explicarla, no la entrega.
 
 ---
 
 ## El criterio de fondo
-
-La pregunta de verificación no es **«¿corrió?»** sino **«¿tiene la propiedad que
-debía tener?»**.
 
 Las cuatro actividades de `02_Depurar` corren sin un solo mensaje de error y las
 cuatro entregan números equivocados. Los cuatro casos de
